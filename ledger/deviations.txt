@@ -1,0 +1,1 @@
+No intentional algorithmic deviations are recorded. Hardware and optimizer settings are release defaults because the manuscript does not report them.

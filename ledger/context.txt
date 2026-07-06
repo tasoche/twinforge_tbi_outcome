@@ -1,0 +1,40 @@
+
+Project context
+
+project_name: twinforge_tbi
+confidence: high
+source: title and methods identify traumatic brain injury real-time uncertainty-aware digital twins
+
+domain: neurocritical care prognostic modeling for traumatic brain injury
+confidence: high
+source: abstract, methods III-A through III-G
+
+framework: PyTorch with plain torch.nn modules
+confidence: medium
+source: manuscript does not name a framework; recurrent encoders, task heads, conformal calibration, and single-pass inference map directly to torch.nn
+
+venue: IEEE Journal of Biomedical and Health Informatics
+confidence: high
+source: page header and manuscript filename
+
+supplementary materials: none found
+confidence: high
+source: sibling file scan found no supplementary file matching supplement, SI, or appendix patterns
+
+primary datasets:
+MIMIC-IV v3.1, MIMIC-IV-Note v2.2, eICU-CRD v2.0, prospective anonymised four-centre cohort under governance agreement
+confidence: high for public datasets, medium for prospective cohort repository timing
+source: methods III-A, experiments IV-A, data availability
+
+compute target:
+not reported in manuscript; release default uses 8 A100 80GB GPUs, global batch 4096, 260 epochs, bfloat16, and 96 hour wall-clock planning budget
+confidence: low as reported fact, high as release configuration
+source: not reported; table II reports 4.7M parameters
+
+hyperparameters:
+not fully reported in manuscript; release config records explicit fixed settings
+confidence: low as reported fact, high as release configuration
+source: methods III-D through III-G and experiments IV-A specify model behavior, splits, repeats, coverage, and metrics but not optimizer settings
+
+extra signals:
+Algorithm 1 uncertainty-gated streaming state update; Algorithm 2 stratified horizon-dependent conformal calibration; equations 1 through 3; tables I through III; no algorithmic safety guarantee claimed for conformal coverage; code and data availability statement present in manuscript but not repeated here

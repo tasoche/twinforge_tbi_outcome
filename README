@@ -1,0 +1,34 @@
+
+Twinforge TBI Outcome
+
+This repository contains the lab implementation for real-time uncertainty-aware traumatic brain injury digital twins. The package trains a streaming multimodal model over tabular electronic-health-record variables, physiological time series, waveform-derived intracranial-pressure channels, and clinical-note embeddings. It predicts mortality, length of stay, clinical deterioration, intracranial-pressure crisis, and six-month unfavorable functional outcome.
+
+Installation
+
+pip install -e .
+conda env create -f environment.yml
+python -m twinforge_tbi.interface.train --config settings/main.yaml
+
+Data
+
+Dataset URLs are listed in dataset_sources.txt. Credentialed PhysioNet access is required for MIMIC-IV, MIMIC-IV-Note, and eICU-CRD. The prospective cohort is governed by site agreements and is represented by manifest schemas rather than raw records.
+
+Training
+
+python -m twinforge_tbi.interface.train --config settings/main.yaml
+
+The main configuration uses 8 GPUs, global batch 4096, 260 epochs, bfloat16, and a low learning rate. The local test configuration in settings/check.yaml is only for verification.
+
+Evaluation
+
+python -m twinforge_tbi.interface.evaluate --config settings/main.yaml
+
+Expected headline retrospective mortality AUROC is 0.909 on the internal MIMIC-IV fold and 0.877 for MIMIC to eICU transport. Expected prospective mortality AUROC is 0.881 with ECE 0.058 and 90 percent coverage 0.886.
+
+Compute Budget
+
+The main run targets 8 NVIDIA A100 80GB devices with node-local NVMe storage. The paper does not report exact hardware or training wall time, so the configuration records this as an explicit release setting.
+
+Checkpoints
+
+Checkpoints are available upon reasonable request.

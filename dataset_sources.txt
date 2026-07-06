@@ -1,0 +1,3 @@
+MIMIC-IV v3.1 | PhysioNet credentialed access | https://physionet.org/content/mimiciv/3.1/ | verified reachable 2026-07-04 | PhysioNet Credentialed Health Data License 1.5.0
+MIMIC-IV-Note v2.2 | PhysioNet credentialed access | https://physionet.org/content/mimic-iv-note/2.2/ | verified reachable 2026-07-04 | PhysioNet Credentialed Health Data License 1.5.0
+eICU Collaborative Research Database v2.0 | PhysioNet credentialed access | https://physionet.org/content/eicu-crd/2.0/ | verified reachable 2026-07-04 | PhysioNet Credentialed Health Data License 1.5.0

@@ -1,0 +1,15 @@
+
+section III-A | cohort governance | source/twinforge_tbi/ingest/cohorts.py | dataset manifests and criteria
+section III-B | multimodal features | source/twinforge_tbi/signals/encoders.py | tabular, temporal, text, waveform branches
+section III-C | problem formulation | source/twinforge_tbi/core/state.py | stream batch and task packet structures
+section III-D | equation 1 | source/twinforge_tbi/core/update.py | unconditional recurrent update
+section III-D | equation 2 | source/twinforge_tbi/core/update.py | uncertainty-gated state propagation
+section III-D | algorithm 1 | source/twinforge_tbi/core/stream.py | online state update and defer flag
+section III-E | equation 3 | source/twinforge_tbi/criteria/multitask.py | masked weighted task loss
+section III-F | algorithm 2 | source/twinforge_tbi/criteria/conformal.py | horizon and stratum thresholds
+section III-G | validation protocol | source/twinforge_tbi/audit/protocol.py | transport and prospective evaluations
+section IV-A | setup | source/twinforge_tbi/ingest/extractors.py | MIMIC and eICU filters
+section IV-B | table I | source/twinforge_tbi/audit/tables.py | mortality comparison registry
+section IV-C | table II | source/twinforge_tbi/audit/ablations.py | ablation registry
+section IV-D | table III | source/twinforge_tbi/audit/tables.py | prospective validation registry
+section V | reliability analyses | source/twinforge_tbi/audit/reliability.py | decile, horizon, missingness, subgroup summaries
